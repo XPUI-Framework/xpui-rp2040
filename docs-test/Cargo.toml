@@ -27,6 +27,12 @@ workspace = true
 undocumented_unsafe_blocks = "deny"
 too_long_first_doc_paragraph = "deny"
 
+# `xpui_static_host`: a firmware links its one backend by name instead of
+# installing it (see xpui's `src/host/linked.rs`). Set through RUSTFLAGS, never a
+# feature: it takes `install` away, and a feature must only ever add.
+[workspace.lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(xpui_static_host)"] }
+
 [workspace.lints.rustdoc]
 unescaped_backticks = "deny"
 

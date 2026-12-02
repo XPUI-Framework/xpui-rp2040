@@ -133,7 +133,7 @@ flowchart TD
   xpui["xpui<br/>the framework"]
   chrome["xpui-chrome<br/>components"]
   boards["xpui-boards<br/>eight devices"]
-  backends["xpui-backends<br/>two backends"]
+  backends["xpui-backends<br/>three backends"]
   simulator["xpui-simulator<br/>a window"]
   gallery["xpui-gallery<br/>the app"]
   rp2040["xpui-rp2040<br/>firmware"]

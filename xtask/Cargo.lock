@@ -5,3 +5,51 @@ version = 4
 [[package]]
 name = "xtask"
 version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-dessen"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-embedded-graphics"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-fui"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-screenshot"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-boards-core"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-boards-pimoroni"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-boards-seeed"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-boards-xteink"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-gallery"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "dessen"
+version = "0.1.0"
+
+[[patch.unused]]
+name = "xpui-chrome"
+version = "0.1.0"
