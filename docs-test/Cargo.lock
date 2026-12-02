@@ -154,10 +154,12 @@ dependencies = [
 [[package]]
 name = "xpui"
 version = "0.1.0"
+source = "git+https://github.com/XPUI-Framework/xpui-framework?branch=main#13aecf4a7447f43a0839fafbe1aa8c9d252c189f"
 
 [[package]]
 name = "xpui-boards-core"
 version = "0.1.0"
+source = "git+https://github.com/XPUI-Framework/xpui-boards?branch=main#9228275665f487187c29c59aa111a8edd595eb26"
 dependencies = [
  "xpui",
 ]
@@ -165,6 +167,7 @@ dependencies = [
 [[package]]
 name = "xpui-boards-pimoroni"
 version = "0.1.0"
+source = "git+https://github.com/XPUI-Framework/xpui-boards?branch=main#9228275665f487187c29c59aa111a8edd595eb26"
 dependencies = [
  "xpui",
  "xpui-boards-core",
@@ -173,6 +176,7 @@ dependencies = [
 [[package]]
 name = "xpui-chrome"
 version = "0.1.0"
+source = "git+https://github.com/XPUI-Framework/xpui-chrome?branch=main#5885e0e2ea912176337c43504cb5cb29d68bb8c7"
 dependencies = [
  "xpui",
 ]
@@ -180,6 +184,7 @@ dependencies = [
 [[package]]
 name = "xpui-embedded-graphics"
 version = "0.1.0"
+source = "git+https://github.com/XPUI-Framework/xpui-backends?branch=main#e15f974063028ea35b5fddfe7748337014b44315"
 dependencies = [
  "embedded-graphics",
  "u8g2-fonts",
@@ -200,31 +205,8 @@ dependencies = [
 [[package]]
 name = "xpui-screenshot"
 version = "0.1.0"
+source = "git+https://github.com/XPUI-Framework/xpui-backends?branch=main#e15f974063028ea35b5fddfe7748337014b44315"
 dependencies = [
  "embedded-graphics",
  "png",
 ]
-
-[[patch.unused]]
-name = "xpui-gallery"
-version = "0.1.0"
-
-[[patch.unused]]
-name = "dessen"
-version = "0.1.0"
-
-[[patch.unused]]
-name = "xpui-boards-seeed"
-version = "0.1.0"
-
-[[patch.unused]]
-name = "xpui-boards-xteink"
-version = "0.1.0"
-
-[[patch.unused]]
-name = "xpui-dessen"
-version = "0.1.0"
-
-[[patch.unused]]
-name = "xpui-fui"
-version = "0.1.0"
